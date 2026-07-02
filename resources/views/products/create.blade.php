@@ -41,16 +41,10 @@
                     </div>
                 </div>
                 <div class="space-y-1.5">
-                    <label for="product_year"
-                        class="block text-xs font-semibold text-slate-700 uppercase tracking-wider">Year</label>
-                    <select id="product_year" name="price" required
-                        class="w-full text-sm text-slate-900 px-3.5 py-2.5 rounded-lg border border-slate-200 bg-slate-50/50 hover:border-slate-300 focus:bg-white focus:border-indigo-500 focus:ring-4 focus:ring-indigo-500/10 transition-all outline-none appearance-none cursor-pointer">
-                        <option value="" disabled selected hidden>Select year</option>
-                        <option value="1">1</option>
-                        <option value="2">2</option>
-                        <option value="3">3</option>
-                        <option value="4">4</option>
-                    </select>
+                    <label for="product_email"
+                        class="block text-xs font-semibold text-slate-700 uppercase tracking-wider">Student Email</label>
+                    <input type="email" id="product_email" name="email" required placeholder="Enter student email"
+                        class="w-full text-sm text-slate-900 placeholder-slate-400 px-3.5 py-2.5 rounded-lg border border-slate-200 bg-slate-50/50 hover:border-slate-300 focus:bg-white focus:border-indigo-500 focus:ring-4 focus:ring-indigo-500/10 transition-all outline-none">
                 </div>
             </div>
 
@@ -67,7 +61,7 @@
                             </p>
                             <p class="text-[10px] text-slate-400 mt-0.5">PNG, JPG, or WEBP formats allowed</p>
                         </div>
-                        <input type="file" name="image" required class="hidden" />
+                        <input type="file" name="image" class="hidden" />
                     </label>
                 </div>
             </div>

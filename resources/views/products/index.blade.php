@@ -1,5 +1,5 @@
 <x-app>
-    <div class="space-y-8 p-6 max-w-7xl mx-auto bg-slate-50/50 min-h-screen">
+    <div class="space-y-8 p-6 max-w-7xl mx-auto bg-slate-50/50">
         <div
             class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 pb-6 border-b border-slate-200">
             <div>
@@ -50,7 +50,7 @@
                                     <th class="px-4 py-3 text-[11px] font-bold uppercase tracking-wider text-slate-500">
                                         Department</th>
                                     <th class="px-4 py-3 text-[11px] font-bold uppercase tracking-wider text-slate-500">
-                                        Year</th>
+                                        Email</th>
                                     <th
                                         class="w-28 pl-3 pr-6 py-3 text-[11px] font-bold uppercase tracking-wider text-slate-500 text-right">
                                         Actions</th>
@@ -79,7 +79,7 @@
                                         </td>
                                         <td class="px-4 py-4">
                                             <span
-                                                class="text-sm font-semibold text-slate-900">{{ $product->price }}</span>
+                                                class="text-sm font-semibold text-slate-900">{{ $product->email }}</span>
                                         </td>
                                         <td class="pl-3 pr-6 py-4 text-right">
                                             <div class="inline-flex items-center gap-1.5">

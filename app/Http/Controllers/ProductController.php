@@ -30,7 +30,7 @@ class ProductController extends Controller
         $data = $request->validate([
             'name' => 'required',
             'category_id' => 'required|exists:categories,id',
-            'price' => 'required|integer|between:1,4',
+            'email' => 'required|email',
             'image' => 'nullable|image'
         ]);
 
@@ -59,7 +59,7 @@ class ProductController extends Controller
         $data = $request->validate([
             'name' => 'required',
             'category_id' => 'required|exists:categories,id',
-            'price' => 'required|integer|between:1,4',
+            'email' => 'required|email',
             'image' => 'nullable|image'
         ]);
 

@@ -8,7 +8,7 @@ class Product extends Model
 {
     protected $fillable = [
         'name',
-        'price',
+        'email',
         'image',
         'category_id',
     ];
