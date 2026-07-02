@@ -94,7 +94,6 @@
                                                     @method('DELETE')
                                                     <button type="submit"
                                                         class="w-8 h-8 inline-flex items-center justify-center rounded-md border border-slate-200 bg-white text-rose-600 hover:bg-rose-50 hover:border-rose-200 transition-all duration-150"
-                                                        onclick="return confirm('Delete student permanence?')"
                                                         title="Purge row">
                                                         <i class="bi bi-trash3-fill text-xs"></i>
                                                     </button>
@@ -165,7 +164,6 @@
                                                     @method('DELETE')
                                                     <button type="submit"
                                                         class="w-8 h-8 inline-flex items-center justify-center rounded-md border border-slate-200 bg-white text-rose-600 hover:bg-rose-50 hover:border-rose-200 transition-all duration-150"
-                                                        onclick="return confirm('Delete department?')"
                                                         title="Purge hierarchy">
                                                         <i class="bi bi-trash3-fill text-xs"></i>
                                                     </button>
